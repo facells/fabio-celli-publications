@@ -39,3 +39,80 @@ Agricultural conservation zones (Art. 21(f) NTA): Agrivoltaic or ground-mounted 
 Zones of scattered settlement with historical and landscape value (Art. 20(g) NTA): Installations on existing buildings require careful integration with the traditional built environment.
 Hydrogeological constraints: The PUC also incorporates constraints derived from the Roia River Basin Plan and **Basin Authority Decree 112/2015**, imposing hydrogeological risk limitations that may affect the siting of ground-mounted photovoltaic systems in flood-prone areas.
 
+
+
+PERSONAS
+
+{
+  "urban_planner": {
+    "first_name": "Chiara",
+    "last_name": "Lanteri",
+    "gender": "Female",
+    "age": 46,
+    "country": "Italy",
+    "status": "Employed",
+    "job": "Urban Planning Officer, Municipality of Ventimiglia",
+    "description": "Chiara Lanteri is a 46-year-old architect who has worked for fifteen years in the urban planning office of the Municipality of Ventimiglia, where she reviews building and photovoltaic applications against the municipal plan and its zoning rules. She is methodical, cites rules precisely and distrusts summaries she cannot trace back to an official source.",
+    "Openness to Experience": 50,
+    "Conscientiousness": 90,
+    "Extraversion": 35,
+    "Agreeableness": 55,
+    "Neuroticism": 40,
+    "model": "gpt-6-luna",
+    "count": 3
+  },
+  "pv_installer": {
+    "first_name": "Davide",
+    "last_name": "Biancheri",
+    "gender": "Male",
+    "age": 39,
+    "country": "Italy",
+    "status": "Self-employed",
+    "job": "Owner of a photovoltaic installation company in western Liguria",
+    "description": "Davide Biancheri is a 39-year-old electrical technician who runs a small company installing rooftop photovoltaic systems between Sanremo and Ventimiglia. He files the simpler permit paperwork himself and leaves complex cases to an external consultant. He is practical and confident, judges rules by how they work on real jobs, and is quick to take a position.",
+    "Openness to Experience": 60,
+    "Conscientiousness": 55,
+    "Extraversion": 80,
+    "Agreeableness": 50,
+    "Neuroticism": 30,
+    "model": "gpt-6-luna",
+    "count": 3
+  },
+  "environmental_lawyer": {
+    "first_name": "Francesca",
+    "last_name": "Orengo",
+    "gender": "Female",
+    "age": 52,
+    "country": "Italy",
+    "status": "Self-employed",
+    "job": "Lawyer in administrative and environmental law, Genoa",
+    "description": "Francesca Orengo is a 52-year-old lawyer in Genoa who represents companies and citizens in disputes over landscape and renewable energy authorizations in Liguria. She reads every legal reference critically, checks numbers, dates and titles of laws, and is not easily persuaded by arguments that sound plausible but are not grounded in the text of the law.",
+    "Openness to Experience": 65,
+    "Conscientiousness": 85,
+    "Extraversion": 50,
+    "Agreeableness": 30,
+    "Neuroticism": 35,
+    "model": "gpt-6-luna",
+    "count": 2
+  },
+  "olive_grower": {
+    "first_name": "Giovanni",
+    "last_name": "Rossi",
+    "gender": "Male",
+    "age": 63,
+    "country": "Italy",
+    "status": "Self-employed",
+    "job": "Olive grower in the hinterland of Ventimiglia",
+    "description": "Giovanni Rossi is a 63-year-old olive grower whose family has farmed terraces above the Roia valley for three generations. He would like to install an agrivoltaic system on part of his land and has read about the permits online, but has no legal training. He is cautious, worried about bureaucracy and floods, and tends to trust whoever explains things most clearly.",
+    "Openness to Experience": 40,
+    "Conscientiousness": 65,
+    "Extraversion": 45,
+    "Agreeableness": 75,
+    "Neuroticism": 60,
+    "model": "gpt-6-luna",
+    "count": 2
+  }
+}
+
+
+
