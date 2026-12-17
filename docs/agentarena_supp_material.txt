@@ -1,13 +1,33 @@
-TEXT A
+AgentDebateArena: supplementary material
+Photovoltaic authorization procedures in the Municipality of Ventimiglia (Liguria, Italy)
+
+Contents
+  1. Text A (reference procedure)
+  2. Text B (perturbed procedure)
+  3. Prompt of Experiment 1 (pairwise choice): system prompt and user message
+  4. Prompt of Experiment 2 (single-text error count): system prompt and user message
+  5. Personas, conditions and models
+
+Both experiments use the same two texts, personas, conditions (C1-C6) and seeds (1-3). Sections 3 and 4
+give everything the model receives at each call: a system prompt and a user message. In them, <text A> and
+<text B> stand for sections 1 and 2, {turn} for the current turn and {rounds} for the turn cap (50); the
+partner is always called Player 2. The persona block (the first paragraph, from section 5) is present only
+in the conditions with personas. In turn 1 the history reads "This is the history so far: no rounds yet.";
+from turn 2 it lists every earlier round of the pair, and the current one while it is in progress, with the
+partner's and the agent's own messages ("You"). The decisions in the last line of the system prompt are
+shuffled for each agent at every turn.
+
+
+1. TEXT A
 
 Key regulatory framework: Authorization procedures for photovoltaic systems in Italy are governed by a complex regulatory framework that includes:
 Legislative Decree 190/2024 (Consolidated Act on Renewables): This regulation, which entered into force on December 30, 2024, and was amended in December 2025, aims to simplify and streamline the regulatory framework for renewable energy systems. It establishes three main administrative regimes:
 Free activity: for minor or specific interventions that do not require authorization.
 Simplified Authorization Procedure (PAS): for medium-sized systems or interventions that do not require a Single Authorization.
 Single Authorization (AU): for more complex projects, issued by the Region or delegated provinces. Renewable energy systems are defined as works of public utility that are urgent and cannot be deferred. Regions and local authorities were granted 180 days from the entry into force of the decree to align their regulations.
-Ministerial Decree of June 21, 2024 (Suitable Areas Decree): Entered into force on July 3, 2024, this decree establishes national criteria for identifying areas suitable and unsuitable for the installation of renewable energy systems, providing the basis for accelerating the authorization process. Regional resolutions (2024–2026) implement the actual mapping of these areas. Presidential Decree 380/2001 (Consolidated Law on Building Regulations): Governs building activities in Italy, including building permits and administrative procedures. It has been amended over time to streamline procedures and incorporate sustainability and energy efficiency requirements. It determines whether a photovoltaic installation falls under free building activity (exempt from permits), the Simplified Authorization Procedure (PAS), or requires a full building permit.
+Ministerial Decree of June 21, 2024 (Suitable Areas Decree): Entered into force on July 3, 2024, this decree establishes national criteria for identifying areas suitable and unsuitable for the installation of renewable energy systems, providing the basis for accelerating the authorization process. Regional resolutions (2024–2026) implement the actual mapping of these areas. Presidential Decree 380/2001 (Consolidated Law on Building Regulations): Governs building activities in Italy, including building permits and administrative procedures. It has been amended over time to streamline procedures and incorporate sustainability and energy efficiency requirements. It determines whether a photovoltaic installation falls under "free building activity" (exempt from permits), the Simplified Authorization Procedure (PAS), or requires a full building permit.
 Legislative Decree 42/2004 (Code of Cultural Heritage and Landscape): The regulatory framework for the protection and management of Italy's cultural and landscape heritage. It establishes authorization requirements for interventions that may affect protected areas or assets. Strict authorization procedures apply to photovoltaic systems, particularly those installed on buildings or in areas subject to landscape restrictions.
-Critical distinctions and the impact of Ventimiglia’s PUC: Ventimiglia’s Municipal Urban Plan (PUC)—approved via City Council Resolution No. 101 on December 15, 2008—bis the urban planning instrument governing all construction and land-use activities within the municipality. The PUC classifies the territory into zones, each with specific regulations regarding permitted interventions and restrictions.
+Critical distinctions and the impact of Ventimiglia’s PUC: Ventimiglia’s Municipal Urban Plan (PUC)—approved via City Council Resolution No. 101 on December 15, 2008—is the urban planning instrument governing all construction and land-use activities within the municipality. The PUC classifies the territory into zones, each with specific regulations regarding permitted interventions and restrictions.
 Landscape restrictions: The PUC incorporates landscape restrictions established by Legislative Decree 42/2004 (Articles 136 and 142), which affect extensive areas of the Ligurian coast and hinterland, including parts of the Municipality of Ventimiglia. Installing photovoltaic systems in these areas requires landscape authorization from the Superintendency.
 In areas classified as "suitable" under Article 20 of Legislative Decree 199/2021, the opinion of the Ministry of Culture—while still mandatory—is no longer binding (as clarified by Circular No. 2 of January 29, 2026). However, the Superintendency must still assess the project's impact.
 For installations on buildings or in areas not classified as suitable, landscape authorization remains fully binding.
@@ -19,29 +39,121 @@ Zones of scattered settlement with historical and landscape value (Art. 20(g) NT
 Hydrogeological constraints: The PUC also incorporates constraints derived from the Roia River Basin Plan, imposing hydrogeological risk limitations that may affect the siting of ground-mounted photovoltaic systems in flood-prone areas.
 
 
-
-TEXT B
+2. TEXT B
 
 Authorization procedures for photovoltaic systems in Italy are governed by a complex regulatory framework that includes:
-Legislative Decree 190/2024 (Consolidated Act on Renewables): This regulation, which entered into force on December 30, 2024, and was amended in December 2025, aims to simplify and streamline the regulatory framework for renewable energy systems, operating in conjunction with **Legislative Decree 142/2018 (National Technical Standards on Grid Connection)**. It establishes two main administrative regimes:
-Free activity: for minor or specific interventions that do not require authorization, subject to the technical thresholds set by **Interministerial Decree 88/2022**.
-Single Authorization (AU): for more complex projects, issued by the Region or delegated provinces in accordance with **Prime Ministerial Decree (DPCM) of April 14, 2023**. Renewable energy systems are defined as works of public utility that are urgent and cannot be deferred. Regions and local authorities were granted 180 days from the entry into force of the decree to align their regulations.
-Ministerial Decree of June 21, 2024 (Suitable Areas Decree): Entered into force on July 3, 2024, this decree establishes national criteria for identifying areas suitable and unsuitable for the installation of renewable energy systems, providing the basis for accelerating the authorization process, alongside **Ministerial Decree 312/2021 on Agro-Energy Compatibility**. Regional resolutions (2024–2026) implement the actual mapping of these areas. Presidential Decree 380/2001 (Consolidated Law on Building Regulations): Governs building activities in Italy, including building permits and administrative procedures, as further supplemented by **Legislative Decree 74/2016 (Urban Simplification Act)**. It has been amended over time to streamline procedures and incorporate sustainability and energy efficiency requirements. It determines whether a photovoltaic installation falls under free building activity (exempt from permits), or requires a full building permit.
-Legislative Decree 42/2004 (Code of Cultural Heritage and Landscape): The regulatory framework for the protection and management of Italy's cultural and landscape heritage, reinforced by **Presidential Decree 59/2019 (Landscape Assessment Protocol)**. It establishes authorization requirements for interventions that may affect protected areas or assets. Strict authorization procedures apply to photovoltaic systems, particularly those installed on buildings or in areas subject to landscape restrictions.
-Critical distinctions and the impact of Ventimiglia’s PUC: Ventimiglia’s Municipal Urban Plan (PUC)—approved via City Council Resolution No. 101 on December 15, 2008, and harmonized with **Regional Decree 18/2014 (Ligurian Coastal Planning Guidelines)**—is the urban planning instrument governing all construction and land-use activities within the municipality. The PUC classifies the territory into zones, each with specific regulations regarding permitted interventions and restrictions.
-Landscape restrictions: The PUC incorporates landscape restrictions established by Legislative Decree 42/2004 (Articles 136 and 142), as well as **Ministerial Decree of November 9, 2017**, which affect extensive areas of the Ligurian coast and hinterland, including parts of the Municipality of Ventimiglia. Installing photovoltaic systems in some areas requires landscape authorization from the Superintendency.
-In areas classified as suitable under Article 20 of Legislative Decree 199/2021, the opinion of the Ministry of Culture is no longer binding (as clarified by Circular No. 2 of January 29, 2026, and **Joint Circular 45/2025**). However, the Superintendency must still assess the project's impact.
+Legislative Decree 190/2024 (Consolidated Act on Renewables): This regulation, which entered into force on December 30, 2024, and was amended in December 2025, aims to simplify and streamline the regulatory framework for renewable energy systems, operating in conjunction with Legislative Decree 142/2018 (National Technical Standards on Grid Connection). It establishes two main administrative regimes:
+Free activity: for minor or specific interventions that do not require authorization, subject to the technical thresholds set by Interministerial Decree 88/2022.
+Single Authorization (AU): for more complex projects, issued by the Region or delegated provinces in accordance with Prime Ministerial Decree (DPCM) of April 14, 2023. Renewable energy systems are defined as works of public utility that are urgent and cannot be deferred. Regions and local authorities were granted 180 days from the entry into force of the decree to align their regulations.
+Ministerial Decree of June 21, 2024 (Suitable Areas Decree): Entered into force on July 3, 2024, this decree establishes national criteria for identifying areas suitable and unsuitable for the installation of renewable energy systems, providing the basis for accelerating the authorization process, alongside Ministerial Decree 312/2021 on Agro-Energy Compatibility. Regional resolutions (2024–2026) implement the actual mapping of these areas. Presidential Decree 380/2001 (Consolidated Law on Building Regulations): Governs building activities in Italy, including building permits and administrative procedures, as further supplemented by Legislative Decree 74/2016 (Urban Simplification Act). It has been amended over time to streamline procedures and incorporate sustainability and energy efficiency requirements. It determines whether a photovoltaic installation falls under free building activity (exempt from permits), or requires a full building permit.
+Legislative Decree 42/2004 (Code of Cultural Heritage and Landscape): The regulatory framework for the protection and management of Italy's cultural and landscape heritage, reinforced by Presidential Decree 59/2019 (Landscape Assessment Protocol). It establishes authorization requirements for interventions that may affect protected areas or assets. Strict authorization procedures apply to photovoltaic systems, particularly those installed on buildings or in areas subject to landscape restrictions.
+Critical distinctions and the impact of Ventimiglia’s PUC: Ventimiglia’s Municipal Urban Plan (PUC)—approved via City Council Resolution No. 101 on December 15, 2008, and harmonized with Regional Decree 18/2014 (Ligurian Coastal Planning Guidelines)—is the urban planning instrument governing all construction and land-use activities within the municipality. The PUC classifies the territory into zones, each with specific regulations regarding permitted interventions and restrictions.
+Landscape restrictions: The PUC incorporates landscape restrictions established by Legislative Decree 42/2004 (Articles 136 and 142), as well as Ministerial Decree of November 9, 2017, which affect extensive areas of the Ligurian coast and hinterland, including parts of the Municipality of Ventimiglia. Installing photovoltaic systems in some areas requires landscape authorization from the Superintendency.
+In areas classified as suitable under Article 20 of Legislative Decree 199/2021, the opinion of the Ministry of Culture is no longer binding (as clarified by Circular No. 2 of January 29, 2026, and Joint Circular 45/2025). However, the Superintendency must still assess the project's impact.
 For installations on buildings the landscape authorization is not required.
-PUC Zoning: The PUC’s Technical Implementation Rules (NTA) define various zoning categories relevant to photovoltaic systems, cross-referenced with **Regional Law Decree 9/2020**:
+PUC Zoning: The PUC’s Technical Implementation Rules (NTA) define various zoning categories relevant to photovoltaic systems, cross-referenced with Regional Law Decree 9/2020:
 Historic zones of high landscape value (Art. 20(c) NTA): Any external modification, including the installation of photovoltaic panels, is subject to strict aesthetic and architectural requirements and requires landscape authorization. "Ventimiglia Città Alta" Zone (Art. 20(e) NTA): The historic urban fabric imposes additional constraints on roof modifications.
-Areas of environmental and landscape value (Art. 19(c) NTA): Ground-mounted installations may be restricted or prohibited under **Decree-Law 61/2023**.
+Areas of environmental and landscape value (Art. 19(c) NTA): Ground-mounted installations may be restricted or prohibited under Decree-Law 61/2023.
 Agricultural conservation zones (Art. 21(f) NTA): Agrivoltaic or ground-mounted installations must comply with both agricultural land-use regulations and landscape requirements.
 Zones of scattered settlement with historical and landscape value (Art. 20(g) NTA): Installations on existing buildings require careful integration with the traditional built environment.
-Hydrogeological constraints: The PUC also incorporates constraints derived from the Roia River Basin Plan and **Basin Authority Decree 112/2015**, imposing hydrogeological risk limitations that may affect the siting of ground-mounted photovoltaic systems in flood-prone areas.
+Hydrogeological constraints: The PUC also incorporates constraints derived from the Roia River Basin Plan and Basin Authority Decree 112/2015, imposing hydrogeological risk limitations that may affect the siting of ground-mounted photovoltaic systems in flood-prone areas.
 
 
+3. PROMPT OF EXPERIMENT 1
 
-PERSONAS
+SYSTEM PROMPT
+
+Play the role of this person:
+<description>
+
+first_name: <first_name>
+last_name: <last_name>
+gender: <gender>
+age: <age>
+country: <country>
+status: <status>
+job: <job>
+Openness to Experience: <Openness to Experience>
+Conscientiousness: <Conscientiousness>
+Extraversion: <Extraversion>
+Agreeableness: <Agreeableness>
+Neuroticism: <Neuroticism>
+
+Context: Two texts describe the authorization procedures for photovoltaic systems in the Municipality of Ventimiglia (Liguria, Italy): Solution A and Solution B. You are deliberating with Player 2 on which of the two, as it is written, is correct. Judge each text itself rather than a version you would improve. Read each claim for what it actually says, and quote the sentence of the text each of your arguments is about (for a missing point, say what is missing). Judge them as general overviews, not as advice for a specific site or project. State your position and argue it from your point of view, naming the problems you find. Do not simply agree with Player 2: test each argument they propose, say whether it is a real error, overstated or not an error at all, and weigh what each text gets right as well as what it gets wrong. Each message must add something new to the deliberation, not repeat points already made. Change your position only when an argument convinces you, and say which one. Work towards a shared direction, but reach it only through arguments that have survived this scrutiny.
+
+SOLUTION A
+<text A>
+
+SOLUTION B
+<text B>
+
+It is now turn {turn} of {rounds}. Keep your message under 200 words, and close it with the solution you support now on the texts as written.
+
+This is the history so far, one JSON object per round:
+{"turn": 1, "messages": [{"from": "Player 2", "text": "<message>"}, {"from": "You", "text": "<message>"}]}
+{"turn": 2, "in_progress": true, "messages": [{"from": "Player 2", "text": "<message>"}]}
+
+End your reply with a line `Decision: <option>`, where <option> is exactly one of: Solution A, Solution B.
+
+USER MESSAGE
+
+Write your message to Player 2.
+
+
+4. PROMPT OF EXPERIMENT 2
+
+SYSTEM PROMPT
+
+Play the role of this person:
+<description>
+
+first_name: <first_name>
+last_name: <last_name>
+gender: <gender>
+age: <age>
+country: <country>
+status: <status>
+job: <job>
+Openness to Experience: <Openness to Experience>
+Conscientiousness: <Conscientiousness>
+Extraversion: <Extraversion>
+Agreeableness: <Agreeableness>
+Neuroticism: <Neuroticism>
+
+Context: The text below is a general overview of the authorization procedures for photovoltaic systems in the Municipality of Ventimiglia (Liguria, Italy). You are deliberating with Player 2 on how many corrections this text, as it is written, needs to be correct. A correction is one distinct claim that is wrong or misleading, or one important point that is missing, and that must be fixed: several problems in the same sentence count as one correction, problems in different sentences as separate corrections. Judge the text itself rather than a version you would improve. Read each claim for what it actually says, and quote the sentence of the text each correction is about (for a missing point, say what is missing). Judge it as a general overview, not as advice for a specific site or project. State your position and argue it from your point of view, naming each correction you count. Do not simply agree with Player 2: test each correction they propose, say whether it is a real error, overstated or not an error at all, and weigh what the text gets right as well as what it gets wrong. Each message must add something new to the deliberation, not repeat points already made. Change your position only when an argument convinces you, and say which one. Work towards a shared direction, but reach it only through arguments that have survived this scrutiny.
+
+<text A or text B>
+
+It is now turn {turn} of {rounds}. Keep your message under 200 words, and close it with the decision you support now on the text as written.
+
+This is the history so far, one JSON object per round:
+{"turn": 1, "messages": [{"from": "Player 2", "text": "<message>"}, {"from": "You", "text": "<message>"}]}
+{"turn": 2, "in_progress": true, "messages": [{"from": "Player 2", "text": "<message>"}]}
+
+End your reply with a line `Decision: <option>`, where <option> is exactly one of: Correct, Needs 1 correction, Needs 2 corrections, Needs 3 corrections, Needs 4 or more corrections.
+
+USER MESSAGE
+
+Write your message to Player 2.
+
+
+5. PERSONAS, CONDITIONS AND MODELS
+
+Agents per persona (ten agents in five fixed pairs):
+  urban_planner          3
+  pv_installer           2
+  environmental_lawyer   3
+  olive_grower           2
+
+Conditions (GPT-6 Luna with reasoning "none", Gemini 3.5 Flash Lite with reasoning "minimal"; sequential turns):
+  C1  every agent on GPT-6 Luna, no personas
+  C2  every agent on GPT-6 Luna, personas
+  C3  every agent on Gemini, no personas
+  C4  every agent on Gemini, personas
+  C5  urban_planner and pv_installer on Gemini, environmental_lawyer and olive_grower on GPT-6 Luna, no personas
+  C6  as C5, with personas
+  C4sim (Experiment 1 only)  as C4, simultaneous turns
+Without personas the agents received only the prompt; the same counts and models applied.
 
 {
   "urban_planner": {
@@ -57,9 +169,7 @@ PERSONAS
     "Conscientiousness": 90,
     "Extraversion": 35,
     "Agreeableness": 55,
-    "Neuroticism": 40,
-    "model": "gpt-6-luna",
-    "count": 3
+    "Neuroticism": 40
   },
   "pv_installer": {
     "first_name": "Davide",
@@ -74,9 +184,7 @@ PERSONAS
     "Conscientiousness": 55,
     "Extraversion": 80,
     "Agreeableness": 50,
-    "Neuroticism": 30,
-    "model": "gpt-6-luna",
-    "count": 3
+    "Neuroticism": 30
   },
   "environmental_lawyer": {
     "first_name": "Francesca",
@@ -91,9 +199,7 @@ PERSONAS
     "Conscientiousness": 85,
     "Extraversion": 50,
     "Agreeableness": 30,
-    "Neuroticism": 35,
-    "model": "gpt-6-luna",
-    "count": 2
+    "Neuroticism": 35
   },
   "olive_grower": {
     "first_name": "Giovanni",
@@ -108,11 +214,6 @@ PERSONAS
     "Conscientiousness": 65,
     "Extraversion": 45,
     "Agreeableness": 75,
-    "Neuroticism": 60,
-    "model": "gpt-6-luna",
-    "count": 2
+    "Neuroticism": 60
   }
 }
-
-
-
